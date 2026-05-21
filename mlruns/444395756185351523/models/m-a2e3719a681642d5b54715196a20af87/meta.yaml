@@ -1,0 +1,10 @@
+artifact_location: file:///C:/MLOps/mlruns/444395756185351523/models/m-a2e3719a681642d5b54715196a20af87/artifacts
+creation_timestamp: 1778791716591
+experiment_id: '444395756185351523'
+last_updated_timestamp: 1778791722783
+model_id: m-a2e3719a681642d5b54715196a20af87
+model_type: null
+name: IsolationForest
+source_run_id: 7396483ab3554763b115e7232c1e8486
+status: 2
+status_message: null

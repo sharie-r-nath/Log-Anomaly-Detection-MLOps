@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/MLOps/mlruns/444395756185351523/1191f65a473f4600bdcf3f4401801e08/artifacts
+end_time: 1778791532881
+entry_point_name: ''
+experiment_id: '444395756185351523'
+lifecycle_stage: active
+run_id: 1191f65a473f4600bdcf3f4401801e08
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778791524422
+status: 3
+tags: []
+user_id: shari

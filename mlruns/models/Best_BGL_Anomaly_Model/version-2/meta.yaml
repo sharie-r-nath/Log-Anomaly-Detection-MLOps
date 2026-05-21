@@ -1,0 +1,16 @@
+creation_timestamp: 1778830545414
+current_stage: Production
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1778830545505
+model_id: m-a822ef9502894728a5ec35f0512bece3
+name: Best_BGL_Anomaly_Model
+run_id: c0a1b8f82d2141858ea0979bb72fbe1d
+run_link: null
+source: models:/m-a822ef9502894728a5ec35f0512bece3
+status: READY
+status_message: null
+storage_location: file:///C:/MLOps/mlruns/444395756185351523/models/m-a822ef9502894728a5ec35f0512bece3/artifacts
+user_id: null
+version: 2
+workspace: default

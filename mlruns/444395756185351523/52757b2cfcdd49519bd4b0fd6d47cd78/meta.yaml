@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/MLOps/mlruns/444395756185351523/52757b2cfcdd49519bd4b0fd6d47cd78/artifacts
+end_time: 1778791546803
+entry_point_name: ''
+experiment_id: '444395756185351523'
+lifecycle_stage: active
+run_id: 52757b2cfcdd49519bd4b0fd6d47cd78
+run_name: IsolationForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778791539753
+status: 3
+tags: []
+user_id: shari
